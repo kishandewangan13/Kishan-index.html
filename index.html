@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kishan Kumar Dewangan | B-High Grade Hindustani Classical Vocalist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        maroon: '#7a0019',
+                        gold: '#d4af37',
+                        cream: '#fff8f0',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #fff8f0; -webkit-font-smoothing: antialiased; }
+        .font-serif { font-family: "Playfair Display", serif; }
+        .text-balance { text-wrap: balance; }
+        .divider { height: 1px; background: linear-gradient(90deg, transparent, #d4af37, transparent); }
+        .ornate-border { position: relative; }
+        .ornate-border:before, .ornate-border:after {
+            content: ''; position: absolute; left: 50%; transform: translateX(-50%);
+            width: 120px; height: 1px; background: linear-gradient(90deg, transparent, #d4af37 20%, #d4af37 80%, transparent);
+        }
+        .ornate-border:before { top: 0; }
+        .ornate-border:after { bottom: 0; }
+        .glass { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .shimmer { position: relative; overflow: hidden; }
+        .shimmer:after {
+            content: ''; position: absolute; top: 0; left: -150%; width: 60%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+            transform: skewX(-20deg); animation: shimmer 8s infinite;
+        }
+        @keyframes shimmer { 0% { left: -150%; } 50% { left: 150%; } 100% { left: 150%; } }
+        ::-webkit-scrollbar { width: 8px; } ::-webkit-scrollbar-track { background: #fff8f0; }
+        ::-webkit-scrollbar-thumb { background: #7a0019; border-radius: 4px; }
+    </style>
+</head>
+<body class="text-stone-800 font-sans selection:bg-gold/30 selection:text-maroon">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-cream/85 glass border-b border-[#eadfc9]">
+        <div class="max-w-[1200px] mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-[72px]">
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-maroon text-gold flex items-center justify-center font-serif text-lg border-gold/30">K</div>
+                    <div class="hidden sm:block">
+                        <div class="font-serif text-[15px] leading-tight tracking-wide text-maroon font-semibold">KISHAN KUMAR DEWANGAN</div>
+                        <div class="text-[10px] tracking-[0.18em] text-stone-500 uppercase">Hindustani Classical Vocalist</div>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center gap-8 text-[13px] tracking-wide uppercase">
+                    <a href="#about" class="hover:text-maroon transition">About</a>
+                    <a href="#performances" class="hover:text-maroon transition">Performances</a>
+                    <a href="#watch" class="hover:text-maroon transition">Watch</a>
+                    <a href="#projects" class="hover:text-maroon transition">Projects</a>
+                    <a href="#contact" class="hover:text-maroon transition">Contact</a>
+                </div>
+                <a href="#contact" class="hidden md:inline-flex items-center px-5 h-9 rounded-full bg-maroon text-cream text-xs tracking-widest uppercase hover:bg-[#5f0014] transition shimmer">Book Concert</a>
+                <button id="menuBtn" class="md:hidden w-9 h-9 flex items-center justify-center">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobileMenu" class="md:hidden hidden border-t border-[#eadfc9] bg-cream">
+            <div class="px-6 py-4 flex flex-col gap-4 text-sm uppercase tracking-wide">
+                <a href="#about" class="hover:text-maroon">About</a>
+                <a href="#performances" class="hover:text-maroon">Performances</a>
+                <a href="#watch" class="hover:text-maroon">Watch</a>
+                <a href="#projects" class="hover:text-maroon">Projects</a>
+                <a href="#contact" class="hover:text-maroon">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="relative pt-[72px] overflow-hidden">
+        <div class="absolute inset-0 bg-maroon"></div>
+        <div class="absolute inset-0 opacity-[0.07]" style="background-image: radial-gradient(#d4af37 1px, transparent 1px); background-size: 24px 24px;"></div>
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] rounded-full bg-gradient-to-b from-gold/20 to-transparent blur-3xl"></div>
+        
+        <div class="relative max-w-[1200px] mx-auto px-6 lg:px-8 py-20 md:py-28 lg:py-36 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-gold/30 bg-gold/10 text-gold text-[11px] tracking-[0.2em] uppercase mb-8">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+                B-High Grade Artist – All India Radio & Doordarshan
+            </div>
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-[64px] lg:text-[78px] leading-[1.05] text-cream font-semibold tracking-wide">
+                KISHAN KUMAR<br class="hidden sm:block"> DEWANGAN
+            </h1>
+            <div class="divider w-32 mx-auto my-8"></div>
+            <p class="font-serif text-xl md:text-2xl text-cream/90 italic">Hindustani Classical Vocalist | Kirana & Gwalior Gharana</p>
+            <p class="mt-6 max-w-2xl mx-auto text-cream/70 leading-relaxed text-[15px] text-balance">
+                An internationally acclaimed vocalist celebrated for slow-developing alaap, intricate sargam taans, and emotive renditions of khayal, thumri, dadra, and bhajan.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#watch" class="w-full sm:w-auto px-8 h-12 rounded-full bg-gold text-maroon font-medium text-sm tracking-wide hover:bg-[#c49d2e] transition flex items-center justify-center gap-2">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    Watch Performances
+                </a>
+                <a href="#about" class="w-full sm:w-auto px-8 h-12 rounded-full border border-cream/20 text-cream/90 text-sm tracking-wide hover:bg-white/5 transition flex items-center justify-center">Explore Artistry</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="relative py-20 md:py-28 bg-cream">
+        <div class="max-w-[1080px] mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <p class="text-[12px] tracking-[0.25em] text-gold uppercase mb-3">About the Artist</p>
+                <h2 class="font-serif text-3xl md:text-[42px] text-maroon leading-tight">A Decade of Rigorous Gurukul Training</h2>
+                <div class="divider w-24 mx-auto my-6"></div>
+            </div>
+
+            <div class="mt-14 grid lg:grid-cols-[1.1fr_1.9fr] gap-12 lg:gap-16 items-start">
+                <div class="relative">
+                    <div class="aspect-[4/5] rounded-[20px] bg-gradient-to-b from-[#f5e9d6] to-[#f0e2c9] border border-[#e8d9bc] p-[1px] shadow-[0_20px_60px_rgba(122,0,25,0.08)]">
+                        <div class="w-full h-full rounded-[18px] bg-cream flex flex-col items-center justify-center p-10 text-center">
+                            <div class="w-28 h-28 rounded-full bg-maroon text-gold flex items-center justify-center font-serif text-[42px] border-2 border-gold/40 shadow-inner">K</div>
+                            <div class="mt-6 font-serif text-2xl text-maroon">Pt. Kishan Kumar Dewangan</div>
+                            <div class="mt-2 text-[12px] tracking-widest text-stone-500 uppercase">Born July 13, 1987 • Rajim, Chhattisgarh</div>
+                            <div class="mt-8 w-full h-px bg-gradient-to-r from-transparent via-gold/50 to-transparent"></div>
+                            <div class="mt-6 grid grid-cols-2 gap-6 w-full text-sm">
+                                <div><div class="text-[11px] uppercase tracking-wide text-stone-500">Gharana</div><div class="font-medium text-maroon mt-1">Kirana & Gwalior</div></div>
+                                <div><div class="text-[11px] uppercase tracking-wide text-stone-500">Grade</div><div class="font-medium text-maroon mt-1">B-High, AIR</div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="text-[17px] leading-relaxed text-stone-700">
+                        Born July 13, 1987, Rajim, Chhattisgarh. Trained 5 years under Pt. Satish Laxmanrao Indurkar (Gwalior Gharana), and 5 years under Pt. Kaivalya Kumar Gurav at Dr. Gangubai Hangal Gurukul, Hubballi (Kirana Gharana). M.A. in Indian Classical Music (Vocal), Indira Kala Sangeet Vishwavidyalaya, Khairagarh. Known for slow developing alaap, intricate sargam taans, khayal, thumri, dadra, bhajan.
+                    </p>
+
+                    <div class="mt-10 grid sm:grid-cols-2 gap-6">
+                        <div class="p-[1px] rounded-2xl bg-gradient-to-b from-gold/40 to-transparent">
+                            <div class="bg-white rounded-2xl p-6 h-full">
+                                <div class="text-[11px] tracking-widest text-gold uppercase mb-2">Principal Gurus</div>
+                                <div class="space-y-3 text-[14px] leading-snug">
+                                    <div><strong class="text-maroon font-medium">Pt. Satish Laxmanrao Indurkar</strong><br><span class="text-stone-600">Gwalior Gharana • 5 Years</span></div>
+                                    <div><strong class="text-maroon font-medium">Pt. Kaivalya Kumar Gurav</strong><br><span class="text-stone-600">Kirana Gharana • Dr. Gangubai Hangal Gurukul, Hubballi • 5 Years</span></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-[1px] rounded-2xl bg-gradient-to-b from-gold/40 to-transparent">
+                            <div class="bg-white rounded-2xl p-6 h-full">
+                                <div class="text-[11px] tracking-widest text-gold uppercase mb-2">Academic</div>
+                                <div class="text-[14px] leading-snug">
+                                    <strong class="text-maroon font-medium">M.A. Indian Classical Music (Vocal)</strong><br>
+                                    <span class="text-stone-600">Indira Kala Sangeet Vishwavidyalaya, Khairagarh</span>
+                                </div>
+                                <div class="mt-4 text-[11px] tracking-widest text-gold uppercase">Specialisation</div>
+                                <div class="mt-1 flex-wrap gap-1.5">
+                                    <span class="px-2.5 py-1 rounded-full bg-cream border border-[#e8d9bc] text-[12px]">Khayal</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-cream border border-[#e8d9bc] text-[12px]">Thumri</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-cream border border-[#e8d9bc] text-[12px]">Dadra</span>
+                                    <span class="px-2.5 py-1 rounded-full bg-cream border border-[#e8d9bc] text-[12px]">Bhajan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performances -->
+    <section id="performances" class="py-20 md:py-24 bg-white border-y border-[#f0e6d8]">
+        <div class="max-w-[1080px] mx-auto px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6">
+                <div>
+                    <p class="text-[12px] tracking-[0.25em] text-gold uppercase mb-3">Concerts</p>
+                    <h2 class="font-serif text-3xl md:text-[38px] text-maroon">Selected Performances</h2>
+                </div>
+                <div class="text-sm text-stone-600">India & International</div>
+            </div>
+            <div class="divider w-full my-8"></div>
+
+            <div class="grid lg:grid-cols-[1.6fr_0.9fr] gap-12">
+                <div>
+                    <h3 class="font-serif text-xl text-maroon mb-5">India</h3>
+                    <div class="grid sm:grid-cols-2 gap-x-8 gap-y-3 text-[15px] leading-relaxed text-stone-700">
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Katgal Music Festival (Kumta)</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Kala & Sangeet Academy (Haveri)</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>National Youth Festival Raipur</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Gunidas National Music Competition Kolhapur</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Awartan Music Concert Latur</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Prabhakar Sangeet Samaroh Amravati</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Shruti Mandal Khairagarh</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Dhyan Sangeet Kala Trust Mangalore</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>All India Radio Raipur</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Kala Parva 2022 Raipur</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Pawas Prasang 24 Aug 2023 Raipur</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Chhetriya Saras Mela 25 Feb 2024 Raipur</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Rajim Kumbh Kalpa 2 Mar 2024</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Guru Purnima Parva 21 July 2024 Mandasour</span></div>
+                        <div class="flex gap-3"><span class="text-gold mt-1">•</span><span>Sawai Gandharva Kundgol Sep 2024</span></div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-serif text-xl text-maroon mb-5">Abroad</h3>
+                    <div class="p-6 rounded-2xl bg-cream border border-[#e8d9bc]">
+                        <div class="flex gap-3 text-[15px]"><span class="text-gold mt-0.5">•</span><span>Sarb Akal Music Society, Calgary, Canada – 2024</span></div>
+                    </div>
+                    <div class="mt-8 p-[1px] rounded-2xl bg-gradient-to-b from-gold/50 to-transparent">
+                        <div class="rounded-2xl bg-maroon text-cream p-6 text-center">
+                            <div class="text-[11px] tracking-[0.2em] uppercase text-gold/80">Accreditation</div>
+                            <div class="font-serif text-xl mt-2">B-High Grade Artist</div>
+                            <div class="text-sm text-cream/80">All India Radio & Doordarshan</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Watch -->
+    <section id="watch" class="py-20 md:py-28 bg-cream">
+        <div class="max-w-[1200px] mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto">
+                <p class="text-[12px] tracking-[0.25em] text-gold uppercase mb-3">Watch & Listen</p>
+                <h2 class="font-serif text-3xl md:text-[42px] text-maroon">Featured Performances</h2>
+                <div class="divider w-24 mx-auto my-6"></div>
+                <p class="text-stone-600">Live concert recordings showcasing raga depth and semi-classical expression.</p>
+            </div>
+
+            <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- 12 videos -->
+                <button onclick="openVideo('WsvzpRPW264')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/WsvzpRPW264/hqdefault.jpg" loading="lazy" alt="Raga Miyan ki Malhar" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+                                <svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-serif text-[17px] text-maroon leading-snug">Raga Miyan ki Malhar</h3>
+                        <p class="text-[13px] text-stone-500 mt-1">Pawas Prasang</p>
+                    </div>
+                </button>
+
+                <button onclick="openVideo('cjt2jpErxrM')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/cjt2jpErxrM/hqdefault.jpg" loading="lazy" alt="Raga Multani" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Raga Multani</h3><p class="text-[13px] text-stone-500 mt-1">Dhyan Sangeet Mangalore</p></div>
+                </button>
+
+                <button onclick="openVideo('8eqriv0VC3E')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/8eqriv0VC3E/hqdefault.jpg" loading="lazy" alt="Raga Miyan ki Todi" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Raga Miyan ki Todi</h3><p class="text-[13px] text-stone-500 mt-1">Awartan Latur</p></div>
+                </button>
+
+                <button onclick="openVideo('FzoFxn0Ylco')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/FzoFxn0Ylco/hqdefault.jpg" loading="lazy" alt="Raga Multani" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Raga Multani</h3><p class="text-[13px] text-stone-500 mt-1">Kala Parva Raipur</p></div>
+                </button>
+
+                <button onclick="openVideo('rOKR8JTCKyk')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/rOKR8JTCKyk/hqdefault.jpg" loading="lazy" alt="Raga Puriya Kalyan" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Raga Puriya Kalyan glimpse</h3><p class="text-[13px] text-stone-500 mt-1">Bhilai</p></div>
+                </button>
+
+                <button onclick="openVideo('I3RvOR56S1s')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/I3RvOR56S1s/hqdefault.jpg" loading="lazy" alt="Raga Jog" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Raga Jog</h3><p class="text-[13px] text-stone-500 mt-1">Sanskar Bharati</p></div>
+                </button>
+
+                <button onclick="openVideo('0nrmJ3xqYIo')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/0nrmJ3xqYIo/hqdefault.jpg" loading="lazy" alt="Thumri Balamwa" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Thumri Balamwa Jaye Base</h3><p class="text-[13px] text-stone-500 mt-1">Thumri</p></div>
+                </button>
+
+                <button onclick="openVideo('QFc7i-gLiDI')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/QFc7i-gLiDI/hqdefault.jpg" loading="lazy" alt="Thumri Ab Ke Sawan" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Thumri Ab Ke Sawan</h3><p class="text-[13px] text-stone-500 mt-1">Thumri</p></div>
+                </button>
+
+                <button onclick="openVideo('pCLKEOnE70M')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/pCLKEOnE70M/hqdefault.jpg" loading="lazy" alt="Thumri Dekho" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Thumri Dekho Jiya Bechain</h3><p class="text-[13px] text-stone-500 mt-1">Thumri</p></div>
+                </button>
+
+                <button onclick="openVideo('5q4wwEqiLLA')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/5q4wwEqiLLA/hqdefault.jpg" loading="lazy" alt="Thumri Ainak" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Thumri Ainak Me Chhab</h3><p class="text-[13px] text-stone-500 mt-1">Thumri</p></div>
+                </button>
+
+                <button onclick="openVideo('SJFLWj5T5lc')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/SJFLWj5T5lc/hqdefault.jpg" loading="lazy" alt="Dadra" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Dadra Tose Vachan</h3><p class="text-[13px] text-stone-500 mt-1">Dadra</p></div>
+                </button>
+
+                <button onclick="openVideo('wHTdyv_jg24')" class="group text-left bg-white rounded-[18px] overflow-hidden border border-[#f0e6d8] shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_40px_rgba(122,0,25,0.12)] transition-all duration-500">
+                    <div class="relative aspect-video bg-black overflow-hidden">
+                        <img src="https://i.ytimg.com/vi/wHTdyv_jg24/hqdefault.jpg" loading="lazy" alt="Bhajan" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+                        <div class="absolute inset-0 flex items-center justify-center"><div class="w-14 h-14 rounded-full bg-gold/90 flex items-center justify-center shadow-lg group-hover:scale-110 transition"><svg width="20" height="20" fill="currentColor" class="text-maroon ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+                    </div>
+                    <div class="p-4"><h3 class="font-serif text-[17px] text-maroon">Bhajan Baje Re Muraliya</h3><p class="text-[13px] text-stone-500 mt-1">Bhajan</p></div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Projects -->
+    <section id="projects" class="py-20 md:py-24 bg-maroon relative overflow-hidden">
+        <div class="absolute inset-0 opacity-[0.05]" style="background-image: radial-gradient(#d4af37 1px, transparent 1px); background-size: 28px 28px;"></div>
+        <div class="relative max-w-[1080px] mx-auto px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-[12px] tracking-[0.25em] text-gold uppercase mb-3">Special Projects</p>
+                <h2 class="font-serif text-3xl md:text-[38px] text-cream">Studio Collaborations</h2>
+                <div class="divider w-24 mx-auto my-6 opacity-60"></div>
+            </div>
+
+            <div class="mt-12 grid md:grid-cols-3 gap-6">
+                <button onclick="openVideo('8Swf9PvqyCw')" class="group relative p-[1px] rounded-[20px] bg-gradient-to-b from-gold/60 to-gold/10 hover:from-gold/80 transition">
+                    <div class="bg-[#5f0014] rounded-[20px] overflow-hidden h-full">
+                        <div class="relative aspect-video">
+                            <img src="https://i.ytimg.com/vi/8Swf9PvqyCw/hqdefault.jpg" loading="lazy" alt="Hey Kuleshwar Mahadev" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#5f0014] via-[#5f0014]/40 to-transparent"></div>
+                            <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/40 text-[10px] tracking-widest text-gold uppercase border border-gold/30">T-Series</div>
+                        </div>
+                        <div class="p-5 text-left">
+                            <h3 class="font-serif text-lg text-cream">Hey Kuleshwar Mahadev</h3>
+                            <p class="text-sm text-cream/70 mt-1">Devotional • T-Series</p>
+                        </div>
+                    </div>
+                </button>
+
+                <button onclick="openVideo('5qE9d_xS_qo')" class="group relative p-[1px] rounded-[20px] bg-gradient-to-b from-gold/60 to-gold/10 hover:from-gold/80 transition">
+                    <div class="bg-[#5f0014] rounded-[20px] overflow-hidden h-full">
+                        <div class="relative aspect-video">
+                            <img src="https://i.ytimg.com/vi/5qE9d_xS_qo/hqdefault.jpg" loading="lazy" alt="Rajiv Lochan" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#5f0014] via-[#5f0014]/40 to-transparent"></div>
+                            <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/40 text-[10px] tracking-widest text-gold uppercase border border-gold/30">T-Series</div>
+                        </div>
+                        <div class="p-5 text-left">
+                            <h3 class="font-serif text-lg text-cream leading-snug">Rajiv Lochan Ke Amar Kahani</h3>
+                            <p class="text-sm text-cream/70 mt-1">with Anuradha Paudwal</p>
+                        </div>
+                    </div>
+                </button>
+
+                <button onclick="openVideo('k_TwAH--obY')" class="group relative p-[1px] rounded-[20px] bg-gradient-to-b from-gold/60 to-gold/10 hover:from-gold/80 transition">
+                    <div class="bg-[#5f0014] rounded-[20px] overflow-hidden h-full">
+                        <div class="relative aspect-video">
+                            <img src="https://i.ytimg.com/vi/k_TwAH--obY/hqdefault.jpg" loading="lazy" alt="Hindustan Sabse Mahan" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#5f0014] via-[#5f0014]/40 to-transparent"></div>
+                            <div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/40 text-[10px] tracking-widest text-gold uppercase border border-gold/30">Sonotek</div>
+                        </div>
+                        <div class="p-5 text-left">
+                            <h3 class="font-serif text-lg text-cream">Hindustan Sabse Mahan</h3>
+                            <p class="text-sm text-cream/70 mt-1">with Sadhana Sargam</p>
+                        </div>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards -->
+    <section class="py-16 bg-white border-y border-[#f0e6d8]">
+        <div class="max-w-[1080px] mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-6 text-center">
+                <div class="p-[1px] rounded-2xl bg-gradient-to-b from-gold/40 to-transparent">
+                    <div class="bg-cream rounded-2xl py-8 px-6 h-full">
+                        <div class="text-[11px] tracking-[0.2em] text-gold uppercase">2021</div>
+                        <div class="font-serif text-xl text-maroon mt-2">B-High Grade AIR</div>
+                        <div class="text-sm text-stone-600 mt-1">All India Radio</div>
+                    </div>
+                <div class="p-[1px] rounded-2xl bg-gradient-to-b from-gold/40 to-transparent">
+                    <div class="bg-cream rounded-2xl py-8 px-6 h-full">
+                        <div class="text-[11px] tracking-[0.2em] text-gold uppercase">2022</div>
+                        <div class="font-serif text-xl text-maroon mt-2">Chhattisgarh Ratna Samman</div>
+                        <div class="text-sm text-stone-600 mt-1">State Honor</div>
+                    </div>
+                <div class="p-[1px] rounded-2xl bg-gradient-to-b from-gold/40 to-transparent">
+                    <div class="bg-cream rounded-2xl py-8 px-6 h-full">
+                        <div class="text-[11px] tracking-[0.2em] text-gold uppercase">2022-23</div>
+                        <div class="font-serif text-xl text-maroon mt-2">Roshan Samman</div>
+                        <div class="text-sm text-stone-600 mt-1">Cultural Excellence</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 md:py-28 bg-cream">
+        <div class="max-w-[960px] mx-auto px-6 lg:px-8">
+            <div class="text-center">
+                <p class="text-[12px] tracking-[0.25em] text-gold uppercase mb-3">Contact</p>
+                <h2 class="font-serif text-3xl md:text-[42px] text-maroon">Bookings & Collaborations</h2>
+                <div class="divider w-24 mx-auto my-6"></div>
+                <p class="text-stone-600 max-w-xl mx-auto">For concerts, festivals, lecture-demonstrations, and media inquiries.</p>
+            </div>
+
+            <div class="mt-12 grid md:grid-cols-3 gap-6">
+                <a href="tel:+919691868485" class="group bg-white border border-[#f0e6d8] rounded-2xl p-6 hover:shadow-lg hover:-translate-y-0.5 transition text-center">
+                    <div class="w-10 h-10 mx-auto rounded-full bg-maroon/5 text-maroon flex items-center justify-center group-hover:bg-maroon group-hover:text-gold transition">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 5c0 10 7 17l2-2c.3-.3.4-.8.2-1.2l-2.5-5.5c-.2-.4-.6-1-.5l-4 1c-.4.1-.8 0-1.1-.3l-3-3c-.3-.3-.4-.7-.3-1.1l1-4c.1-.4-.1-.8-.5-1L5.2 2.3C4.8 2.1 4.3 2.2 4 2.5L3 5z"/></svg>
+                    </div>
+                    <div class="mt-4 text-[12px] uppercase tracking-wide text-stone-500">Phone</div>
+                    <div class="font-medium text-maroon mt-1">+91-9691868485</div>
+                </a>
+                <a href="mailto:kishandewangan.official@gmail.com" class="group bg-white border border-[#f0e6d8] rounded-2xl p-6 hover:shadow-lg hover:-translate-y-0.5 transition text-center">
+                    <div class="w-10 h-10 mx-auto rounded-full bg-maroon/5 text-maroon flex items-center justify-center group-hover:bg-maroon group-hover:text-gold transition">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 6l8 7 8-7"/></svg>
+                    </div>
+                    <div class="mt-4 text-[12px] uppercase tracking-wide text-stone-500">Email</div>
+                    <div class="font-medium text-maroon mt-1 break-all">kishandewangan.official@gmail.com</div>
+                </a>
+                <div class="bg-white border border-[#f0e6d8] rounded-2xl p-6 text-center">
+                    <div class="w-10 h-10 mx-auto rounded-full bg-maroon/5 text-maroon flex items-center justify-center">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 12c2.8 0 5-2.2 5-5s-2.2-5-5-5-5 2.2-5 5 2.2 5 5 5z"/><path d="M20 21c0-4.4-3.6-8-8-8s-8 3.6-8 8"/></svg>
+                    </div>
+                    <div class="mt-4 text-[12px] uppercase tracking-wide text-stone-500">Social</div>
+                    <div class="mt-2 flex items-center justify-center gap-4 text-sm">
+                        <a href="https://www.youtube.com/@kishandewanganofficial8424" target="_blank" class="text-maroon hover:text-gold transition">YouTube</a>
+                        <span class="text-stone-300">/</span>
+                        <a href="https://instagram.com/kishan_dewangan_official" target="_blank" class="text-maroon hover:text-gold transition">Instagram</a>
+                        <span class="text-stone-300">/</span>
+                        <a href="https://facebook.com/Kishan.vocal" target="_blank" class="text-maroon hover:text-gold transition">Facebook</a>
+                    </div>
+                    <div class="mt-1 text-[12px] text-stone-500">@kishandewanganofficial8424 • @kishan_dewangan_official</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 border-t border-[#eadfc9] bg-white">
+        <div class="max-w-[1200px] mx-auto px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-[13px] text-stone-500">
+            <div>© 2025 Kishan Kumar Dewangan. All Rights Reserved.</div>
+            <div class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                <span>Hindustani Classical Vocalist • Kirana & Gwalior Gharana</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="fixed inset-0 z-[100] hidden">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-md" onclick="closeVideo()"></div>
+        <div class="relative w-full h-full flex items-center justify-center p-4 md:p-8">
+            <div class="relative w-full max-w-5xl aspect-video bg-black rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+                <button onclick="closeVideo()" class="absolute top-3 right-3 z-10 w-9 h-9 rounded-full bg-black/60 text-white hover:bg-black/80 flex items-center justify-center backdrop-blur">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
+                <iframe id="videoFrame" class="w-full h-full" src="" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        menuBtn?.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('#mobileMenu a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+
+        const modal = document.getElementById('videoModal');
+        const frame = document.getElementById('videoFrame');
+        function openVideo(id) {
+            frame.src = `https://www.youtube.com/embed/${id}?autoplay=1&rel=0&modestbranding=1`;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeVideo() {
+            modal.classList.add('hidden');
+            frame.src = '';
+            document.body.style.overflow = '';
+        }
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeVideo(); });
+    </script>
+</body>
+</html>
